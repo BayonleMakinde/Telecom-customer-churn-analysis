@@ -1,4 +1,4 @@
-# Codveda-Exploratory-Data-Analysis-EDA-churn-bigml-80.csv-Data-Analysis-Intern
+#xploratory-Data-Analysis-EDA-churn-bigml-80.csv-Data-Analysis-Intern
 ---
 
 # 📉 Telecom Customer Churn: Decoding Behavioral Patterns 
