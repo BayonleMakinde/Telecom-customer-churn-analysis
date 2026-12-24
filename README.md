@@ -1,4 +1,4 @@
-# Exploratory-Data-Analysis-EDA-churn-bigml-80.csv
+# telecom-customer-churn-analysis
 ---
 
 # 📉 Telecom Customer Churn: Decoding Behavioral Patterns 
